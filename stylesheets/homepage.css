@@ -118,3 +118,51 @@ code {
     padding: 40px 15px;
     /*text-align: center;*/
 }
+
+@media (max-width: 767px) {
+    .activity-list {
+        margin: 0;
+    }
+
+    .activity-list > .col-xs-3 {
+        float: none;
+        width: auto;
+        padding: 0;
+    }
+
+    .activity-list > .col-xs-3 p,
+    .history-list td:first-child h4 {
+        margin: 0 0 2px;
+        color: #666;
+        font-size: 15px;
+        font-weight: 500;
+        line-height: 1.43;
+    }
+
+    .activity-text p,
+    .history-list tr {
+        margin-bottom: 14px;
+    }
+
+    .history-list,
+    .history-list > tbody,
+    .history-list > tbody > tr,
+    .history-list > tbody > tr > td {
+        display: block;
+    }
+
+    .history-list > tbody > tr > td {
+        width: auto !important; /* Override the desktop date column's inline width. */
+        padding: 0;
+        border: 0;
+    }
+
+    .history-list td:last-child h4 {
+        margin: 0 0 2px;
+        line-height: 1.4;
+    }
+
+    .history-list .author {
+        margin: 0;
+    }
+}
